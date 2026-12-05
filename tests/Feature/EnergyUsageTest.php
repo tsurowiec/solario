@@ -314,7 +314,7 @@ class EnergyUsageTest extends TestCase
             ->assertDontSee('(~')
             ->assertSeeInOrder([
                 number_format($d->amount, 2), 'PLN', number_format($d->pricePerUnit, 2), 'PLN/kWh',
-                '~'.number_format($d->estimatedAmount, 2), 'PLN', '~'.number_format($d->estimatedUsage), 'kWh',
+                '~'.number_format($d->estimatedAmount), 'PLN', '~'.number_format($d->estimatedUsage), 'kWh',
             ]);
     }
 

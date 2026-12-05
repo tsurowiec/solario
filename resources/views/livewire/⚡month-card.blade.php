@@ -70,7 +70,7 @@ new class extends Component {
         @if ($d->estimatedUsage !== null)
             <div class="grid grid-cols-2 gap-2 mt-4" title="{{ __('Estimated for the whole month') }}">
                 @if ($d->estimatedAmount !== null)
-                    <x-stat icon="banknotes" color="text-zinc-400" :value="'~'.number_format($d->estimatedAmount, 2)" unit="PLN" />
+                    <x-stat icon="banknotes" color="text-zinc-400" :value="'~'.number_format($d->estimatedAmount)" unit="PLN" />
                 @endif
                 <div class="col-start-2"><x-stat icon="light-bulb" color="text-zinc-400" :value="'~'.number_format($d->estimatedUsage)" unit="kWh" /></div>
             </div>
