@@ -160,7 +160,6 @@ return [
     */
 
     'features' => [
-        Features::registration(),
         Features::resetPasswords(),
         Features::passkeys([
             'confirmPassword' => true,

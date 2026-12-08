@@ -7,6 +7,7 @@ composer run dev        # start all dev processes (server, queue, logs, vite)
 composer test           # lint check + PHPUnit
 composer lint           # auto-fix code style with Pint
 php artisan migrate     # run pending migrations
+php artisan user:create # add a user (registration is disabled); asks for name / email / password (min 8 chars)
 ```
 
 ## Stack
