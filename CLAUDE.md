@@ -8,6 +8,7 @@ composer test           # lint check + PHPUnit
 composer lint           # auto-fix code style with Pint
 php artisan migrate     # run pending migrations
 php artisan user:create # add a user (registration is disabled); asks for name / email / password (min 8 chars)
+php artisan db:import-sqlite <file>  # copy app data (users, passkeys, prices, readings, car charges) from a SQLite file into the default DB, keeping ids; --force replaces existing rows
 ```
 
 ## Stack

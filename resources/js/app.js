@@ -1,6 +1,8 @@
 import flatpickr from 'flatpickr';
 window.flatpickr = flatpickr;
 
-import ApexCharts from 'apexcharts';
-window.ApexCharts = ApexCharts;
-window.dispatchEvent(new CustomEvent('apexcharts-ready'));
+// ApexCharts is ~580 kB, so it gets its own chunk; charts wait for 'apexcharts-ready'.
+import('apexcharts').then(({ default: ApexCharts }) => {
+    window.ApexCharts = ApexCharts;
+    window.dispatchEvent(new CustomEvent('apexcharts-ready'));
+});

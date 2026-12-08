@@ -22,6 +22,10 @@ export default defineConfig({
         }),
         tailwindcss(),
     ],
+    build: {
+        // ApexCharts alone is ~550 kB minified and can't be split further.
+        chunkSizeWarningLimit: 600,
+    },
     server: {
         cors: true,
         watch: {
